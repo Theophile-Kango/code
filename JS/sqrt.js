@@ -15,4 +15,4 @@ var mySqrt = function (x) {
   return left - 1;
 };
 
-console.log(mySqrt(10));
+console.log(mySqrt(81));

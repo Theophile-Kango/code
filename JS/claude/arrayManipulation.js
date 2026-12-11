@@ -1,0 +1,3 @@
+const arrayManipulation = (n, queries) => {
+    
+}
